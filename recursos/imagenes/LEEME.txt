@@ -1,0 +1,5 @@
+Pon aquí tus fotos (jpg o png). Nombres que ya busca el proyecto:
+  recuerdo-01.jpg ... recuerdo-10.jpg   -> recuerdos de la galaxia (mismo orden que en js/config.js)
+  collage-01.jpg ... collage-06.jpg     -> fotos del carrusel final (apartado Historia)
+  corazon.png                           -> (opcional) corazón PNG para la lluvia de la Playlist
+Si falta una foto se muestra una imagen de relleno. Puedes usar otros nombres: solo cámbialos en js/config.js.

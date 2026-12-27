@@ -1,0 +1,3 @@
+Una canción por apartado (mp3). Nombres que ya busca el proyecto:
+  galaxia.mp3  arbol.mp3  lirios.mp3  playlist.mp3  carta.mp3  historia.mp3
+Si falta un archivo suena una melodía sintetizada. Para el candado usa MUSICA.log en js/config.js.

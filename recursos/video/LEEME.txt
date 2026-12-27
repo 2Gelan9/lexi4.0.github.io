@@ -1,0 +1,1 @@
+Pon aquí tu video (mp4). Ejemplo: nosotros.mp4 y luego en js/config.js: const VIDEO_HISTORIA = "recursos/video/nosotros.mp4";

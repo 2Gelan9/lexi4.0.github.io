@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Historia</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Great+Vibes&display=swap">
+<link rel="stylesheet" href="../css/estilos.css">
+<style>
+#ttl{font-size:2.3rem;animation:glw 2.6s ease-in-out infinite}
+@keyframes glw{0%,100%{filter:drop-shadow(0 0 4px #ff9ec9)}50%{filter:drop-shadow(0 0 16px #d9a8ff) drop-shadow(0 0 26px #ff6fb1)}}
+@keyframes pul{0%,100%{box-shadow:0 0 14px rgba(199,125,255,.35);border-color:rgba(199,125,255,.6)}50%{box-shadow:0 0 34px rgba(255,111,177,.8);border-color:#ff9ec9}}
+#stage{animation:pul 2.8s ease-in-out infinite}
+#px.swap{animation:swp .7s}
+@keyframes swp{from{filter:brightness(2.4) blur(2px);opacity:.3}}
+#cap{min-height:5.6em;font-size:1.22rem}
+#cap.typing::after{content:"▌";margin-left:2px;animation:blk .7s steps(2,jump-none) infinite;color:var(--ac)}
+@keyframes blk{50%{opacity:0}}
+#ctl button{animation:beat 2.2s ease-in-out infinite}
+@keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.1)}30%{transform:scale(1)}}
+#dots i{transition:transform .3s,background .3s}
+#orn{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+#orn span{position:absolute;bottom:-30px;animation:rise linear infinite;opacity:0}
+@keyframes rise{0%{transform:translateY(0) rotate(0);opacity:0}10%{opacity:.9}90%{opacity:.7}100%{transform:translateY(-110vh) rotate(40deg);opacity:0}}
+#hint{display:none;margin:10px 0 0;font-style:italic;color:var(--ac);animation:blk2 1.6s ease-in-out infinite}
+@keyframes blk2{50%{opacity:.35;transform:translateY(4px)}}
+#colw{display:none;max-width:480px;margin:22px auto 12px;background:var(--card);border:1px solid var(--lil);border-radius:18px;padding:14px 12px 18px}
+#colw.on{display:block;animation:pul 2.8s ease-in-out infinite,colin 1s both}
+@keyframes colin{from{opacity:0;transform:translateY(30px) scale(.94)}}
+#colw h2{font-size:2.1rem;animation:glw 2.6s ease-in-out infinite}
+#colw p{margin:2px 0 12px;opacity:.85;font-style:italic}
+#cg{display:grid;grid-template-columns:repeat(2,1fr);gap:16px 14px;padding:6px 4px}
+@media (min-width:700px){#cg{grid-template-columns:repeat(4,1fr)}}
+#cg .pol{width:auto;opacity:0;animation:polin .7s both,flt2 4.5s ease-in-out infinite}
+#cg .pol img{height:auto;aspect-ratio:1/1}
+@keyframes polin{from{opacity:0;transform:translateY(40px) scale(.6) rotate(0)}to{opacity:1;transform:translateY(0) scale(1) rotate(var(--r))}}
+@keyframes flt2{0%,100%{transform:rotate(var(--r)) translateY(0)}50%{transform:rotate(calc(var(--r)*-.6)) translateY(-5px)}}
+#cg .pol:active{filter:brightness(1.15)}
+#cg .pol div{font-size:.8rem;line-height:1.25;padding-top:6px;font-style:italic;text-align:center}
+#fin{font-family:"Great Vibes",cursive;font-size:2.3rem;text-align:center;margin:20px 0 4px;opacity:0;background:linear-gradient(100deg,#ffd6ec,#fff,#d9a8ff,#ff9ec9,#ffd6ec);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:fin .9s both,shn 3.5s linear infinite,glw 2.2s ease-in-out infinite}
+@keyframes fin{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:scale(1)}}
+@keyframes shn{to{background-position:300% 0}}
+</style>
+</head>
+<body data-page="col" data-base="../">
+<section class="sec on" id="s-col"><div id="orn"></div><div class="pane"><h2 id="ttl">Nuestra historia</h2>
+    <div id="stage"><canvas id="px" width="128" height="80"></canvas></div>
+    <p id="cap"></p>
+    <div id="ctl"><button id="pv" aria-label="Anterior">‹</button><div id="dots"></div><button id="nx" aria-label="Siguiente">›</button></div>
+    <p id="hint">Desliza hacia abajo para ver nuestros recuerdos ↓</p>
+    <div id="colw"><h2>Nuestros recuerdos</h2><p>16 momentos que guardo en el corazón</p><div id="cg"></div><div id="fin"></div></div>
+    <video id="vid" controls playsinline style="display:none;width:min(92vw,480px);margin:18px auto 0;border-radius:14px;border:3px solid var(--lil)"></video>
+  </div></section>
+<script src="../js/config.js"></script>
+<script src="../js/comun.js"></script>
+<script src="../js/historia.js"></script>
+</body>
+</html>

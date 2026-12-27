@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Carta</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Great+Vibes&display=swap">
+<link rel="stylesheet" href="../css/estilos.css">
+<style>
+#book b{font-size:2.1rem}
+.qz{max-width:460px;margin:0 auto 18px;background:var(--card);border:1px solid var(--lil);border-radius:18px;padding:16px;box-shadow:0 0 24px rgba(199,125,255,.3)}
+.qz h3{font-family:"Great Vibes",cursive;font-weight:400;font-size:1.9rem;margin:0 0 2px}
+.qz .pg{opacity:.8;font-size:.9rem;margin-bottom:8px}
+.qz .qq{font-size:1.25rem;margin:8px 0 12px}
+.qz .op{display:block;width:100%;margin:8px 0;padding:11px 14px;border-radius:14px;border:1.5px solid var(--lil);background:rgba(255,255,255,.06);color:var(--tx);font:inherit;font-size:1.05rem;text-align:left;cursor:pointer}
+.qz .op:active{background:rgba(199,125,255,.25)}
+.qz .op.ok{background:rgba(80,200,130,.35);border-color:#6fe3a0}
+.qz .op.no{background:rgba(255,90,120,.35);border-color:#ff7a96}
+.qz .msg{margin-top:10px;font-style:italic;min-height:1.3em;color:var(--ac)}
+#prz{display:flex;gap:12px;justify-content:center;margin:12px 0}
+#prz .fr{flex:1;max-width:170px;cursor:pointer;background:#fff;padding:6px 6px 4px;border-radius:6px;box-shadow:0 6px 18px rgba(0,0,0,.5);color:#4a1d3a;font-size:.9rem}
+#prz img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block}
+#pdfm{margin-top:8px;font-style:italic;min-height:1.3em;color:var(--ac)}
+#book b{background:linear-gradient(100deg,#ffd6ec,#ffffff,#d9a8ff,#ff9ec9,#ffd6ec);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:shine 3.5s linear infinite,glw 2.2s ease-in-out infinite}
+@keyframes shine{to{background-position:300% 0}}
+@keyframes glw{0%,100%{filter:drop-shadow(0 0 4px #ff9ec9)}50%{filter:drop-shadow(0 0 16px #d9a8ff) drop-shadow(0 0 28px #ff6fb1)}}
+#book,.qz{animation:pul 2.6s ease-in-out infinite}
+.qz{animation-delay:.9s}
+@keyframes pul{0%,100%{box-shadow:0 0 14px rgba(199,125,255,.35);border-color:rgba(199,125,255,.55)}50%{box-shadow:0 0 34px rgba(255,111,177,.8),0 0 8px rgba(255,255,255,.4) inset;border-color:#ff9ec9}}
+#book .bk{animation:flt 2.4s ease-in-out infinite}
+@keyframes flt{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-6px) rotate(4deg)}}
+#book small{animation:blk 1.6s steps(2,jump-none) infinite}
+@keyframes blk{50%{opacity:.35}}
+.qz h3{animation:glw 2.6s ease-in-out infinite}
+#qgo{animation:beat 1.3s ease-in-out infinite}
+@keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.1)}30%{transform:scale(1)}45%{transform:scale(1.07)}}
+.qz .op{animation:opin .5s both}.qz .op:nth-child(3){animation-delay:.08s}.qz .op:nth-child(4){animation-delay:.16s}.qz .op:nth-child(5){animation-delay:.24s}
+@keyframes opin{from{opacity:0;transform:translateX(-14px)}}
+#prz .fr{animation:pul2 1.8s ease-in-out infinite}#prz .fr:nth-child(2){animation-delay:.6s}
+@keyframes pul2{0%,100%{transform:rotate(-2deg) scale(1);box-shadow:0 6px 18px rgba(0,0,0,.5)}50%{transform:rotate(2deg) scale(1.05);box-shadow:0 0 26px rgba(255,200,120,.9)}}
+#paper{animation:pap 4s ease-in-out infinite}
+@keyframes pap{0%,100%{box-shadow:0 10px 40px rgba(0,0,0,.5)}50%{box-shadow:0 10px 40px rgba(0,0,0,.5),0 0 26px rgba(255,150,200,.5)}}
+#pdf{animation:beat 2.2s ease-in-out infinite}
+</style>
+</head>
+<body data-page="let" data-base="../">
+<section class="sec on" id="s-let"><canvas id="fx"></canvas><div class="pane"><div id="book"><div class="bk">📖</div><div><small>Próximamente</small><b>«Naturalexa»</b><span>Un poemario… un detalle que lo cambia todo</span><i id="bc"></i></div></div>
+    <div class="qz" id="qz"><h3>Resuelve el quest 🗝️</h3><div class="pg" id="qpg">¿Cuánto conoces a tu bb? Respóndelo todo bien y obtén un adelanto de tu poemario ahora.</div><div id="qbody"><button class="btn" id="qgo" style="border:0;cursor:pointer;font:inherit;font-weight:700">Empezar 💜</button></div><div class="msg" id="qm"></div></div>
+    <div id="paper"><h2>Para mi eterna primavera</h2><div id="lb"></div>
+    <p style="text-align:right;font-style:italic" id="sg"></p></div>
+    <button class="btn" id="pdf" style="border:0;cursor:pointer;font:inherit;font-weight:700">Descargar la carta en PDF 📄</button><div id="pdfm"></div></div></section>
+<script src="../js/config.js"></script>
+<script src="../js/comun.js"></script>
+<script src="../js/carta.js"></script>
+</body>
+</html>
